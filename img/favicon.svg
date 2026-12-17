@@ -1,6 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DK">
-  <rect width="64" height="64" rx="16" fill="#0b1220"/>
-  <rect x="2.5" y="2.5" width="59" height="59" rx="13.5" fill="none" stroke="#38bdf8" stroke-width="3"/>
-  <path fill="#f8fafc" fill-rule="evenodd" d="M10 16h11.2C30.8 16 36 21.8 36 32S30.8 48 21.2 48H10V16zm8.2 7.6v16.8h2.8c4.6 0 7.2-2.6 7.2-8.4s-2.6-8.4-7.2-8.4h-2.8z"/>
-  <path fill="#38bdf8" d="M40.2 16h6.2v12L51.6 16h5.6L48.6 32l8.6 16h-5.8l-5.4-12V48h-6.2V16z"/>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="12" y1="15" x2="54" y2="49">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.08" r="0.95">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.95" cy="1" r="0.8">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#070a12"/>
+  <rect width="64" height="64" rx="16" fill="url(#glow)"/>
+  <rect width="64" height="64" rx="16" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="url(#g)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(-1.5 0)" fill="none" stroke="url(#g)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 17H22A11 15 0 0 1 22 47H15Z"/>
+    <path d="M40 17V47"/>
+    <path d="M51 17L40 33"/>
+    <path d="M43.4 28L52 47"/>
+  </g>
+  <circle cx="56" cy="9.5" r="2.8" fill="#34d399"/>
+  <circle cx="56" cy="9.5" r="4.6" fill="#34d399" fill-opacity="0.25"/>
 </svg>
